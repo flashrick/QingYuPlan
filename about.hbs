@@ -1,0 +1,16 @@
+轻语清单(QingYuPlan)用到的第三方组件及其许可
+Third-party components used by QingYuPlan and their licenses
+
+字体 Inter、Nunito 的许可见 OFL-Inter.txt、OFL-Nunito.txt;语义模型 bge-small-zh-v1.5 的许可见 LICENSE-bge.txt。
+
+{{#each licenses}}
+================================================================================
+{{{name}}} ({{{id}}})
+
+Used by:
+{{#each used_by}}  - {{crate.name}} {{crate.version}}
+{{/each}}
+
+{{{text}}}
+
+{{/each}}

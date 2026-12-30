@@ -1,0 +1,12 @@
+[package]
+name = "plan"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+# 清单的数据模型:清单、任务、步骤、智能视图、排序。不依赖界面。
+
+[dependencies]
+sync.workspace = true
+serde_json.workspace = true
+chrono.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "theme"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+# 20 款预设主题的颜色和形状,以及随程序带的拉丁字体。不依赖界面。
+
+[dependencies]

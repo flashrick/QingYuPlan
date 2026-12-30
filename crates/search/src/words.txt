@@ -1,0 +1,204 @@
+牙医 牙科 看牙 洗牙 补牙 牙疼 拔牙 dentist dental tooth teeth
+医生 大夫 看病 医院 门诊 就诊 挂号 doctor hospital clinic physician
+体检 身体检查 checkup check-up physical
+疫苗 打针 接种 预防针 vaccine vaccination shot
+药品 吃药 买药 开药 药店 medicine pill prescription pharmacy drug
+眼科 眼睛 视力 eye optometrist
+眼镜 配镜 glasses
+护照 passport
+签证 visa
+身份证 证件 identity
+驾照 驾驶证 考驾照 学车 driver license licence driving
+火车票 车票 高铁 动车 火车 train ticket
+机票 飞机 航班 登机 flight airline airport plane ticket
+酒店 宾馆 旅馆 民宿 住宿 hotel airbnb hostel
+旅行 旅游 出行 度假 出游 travel trip vacation holiday
+行李 打包 luggage pack suitcase
+房租 租金 交租 rent
+房东 landlord
+物业 物业费 property
+电费 水费 水电 燃气费 煤气费 electricity utility bill
+账单 缴费 bill invoice
+发票 收据 invoice receipt
+报销 差旅费 出差 expense reimbursement reimburse
+工资 薪水 薪资 salary payroll
+报税 税务 交税 个税 tax
+保险 投保 insurance
+银行 开户 bank
+信用卡 credit
+还款 还钱 欠款 repay debt loan
+贷款 房贷 按揭 mortgage loan
+预算 budget
+付款 支付 付钱 pay payment
+退款 退货 refund return
+取消 退订 注销 cancel unsubscribe
+订阅 会员 续费 subscription subscribe membership renew
+续签 续期 更新 renew renewal
+快递 包裹 邮件包 parcel package delivery
+寄出 邮寄 寄件 mail ship send
+邮件 电子邮件 邮箱 email mail
+电话 打电话 致电 call phone
+回复 答复 reply respond
+短信 消息 message text
+会议 开会 meeting
+会议纪要 会议记录 minutes notes
+会议室 room
+演讲 演示 分享 汇报 宣讲 presentation present talk slides deck
+幻灯片 课件 ppt slides deck powerpoint
+报告 汇报 report
+周报 周总结 weekly
+年终总结 年度总结 annual review
+总结 小结 summary
+目标 指标 绩效 kpi okr goal objective
+计划 规划 plan planning roadmap
+简历 求职 找工作 resume cv job
+面试 招聘 招人 候选人 interview hiring recruit candidate
+入职 新员工 新同事 新人 onboarding onboard newcomer
+请假 休假 年假 leave pto vacation dayoff
+合同 协议 contract agreement
+签字 签名 签署 sign signature
+打印 print
+打印机 printer
+墨盒 硒鼓 ink toner cartridge
+扫描 scan
+客户 client customer
+老板 领导 上司 boss manager
+同事 团队 colleague team coworker
+代码 程序 code coding
+代码审查 代码评审 审查 评审 review pr
+合并 merge
+拉取请求 合并请求 pr pull merge
+缺陷 漏洞 故障 报错 错误 bug issue error crash
+修复 修理 维修 修好 fix repair broken
+单元测试 测试 用例 test testing qa
+部署 上线 发布 deploy release launch ship
+数据库 database db sql postgres mysql sqlite
+服务器 主机 server
+域名 网址 domain
+网站 网页 website site web
+登录 登陆 login signin
+注册 register signup registration
+账号 帐号 账户 account
+密码 口令 password
+权限 permission access
+接口 api interface
+文档 说明书 document documentation docs readme
+设计 设计稿 design figma mockup
+性能 优化 加速 performance optimize optimise speed
+升级 upgrade
+迁移 migrate migration
+备份 存档 backup archive
+同步 sync
+重构 整理代码 refactor
+电脑 笔记本电脑 计算机 computer laptop pc
+手机 phone iphone android mobile
+电池 battery
+充电器 充电 charger charge
+宽带 网络 上网 internet broadband wifi network
+路由器 router wifi
+系统 操作系统 windows os
+照片 相片 图片 photo picture image
+视频 影片 video
+视频网站 流媒体 netflix youtube streaming
+电影 影院 movie film cinema
+音乐 歌曲 music song
+吉他 guitar
+钢琴 piano
+乐器 吉他 钢琴 小提琴 架子鼓 古筝 instrument
+书籍 看书 阅读 读书 book read reading
+图书馆 library
+小说 novel fiction
+笔记 note notes
+博客 文章 blog article post
+写作 写文章 write writing essay
+学习 课程 上课 study learn course class
+英语 口语 english
+日语 japanese
+外语 英语 日语 法语 德语 西班牙语 language
+考试 测验 exam test
+作业 功课 homework assignment
+学校 school
+家长会 老师 teacher parent
+孩子 小孩 儿子 女儿 娃 宝宝 kid child son daughter baby
+妈妈 母亲 老妈 mom mother mum
+爸爸 父亲 老爸 dad father
+父母 爸妈 家长 长辈 parents
+爷爷 奶奶 外公 外婆 姥姥 姥爷 祖父 祖母 老人 长辈 grandpa grandma grandparents
+老婆 妻子 太太 媳妇 wife
+老公 丈夫 先生 husband
+朋友 哥们 闺蜜 friend
+生日 birthday
+蛋糕 cake
+礼物 礼品 送礼 gift present
+聚会 派对 聚餐 party gathering
+婚礼 结婚 婚宴 随份子 wedding marriage marry
+圣诞 圣诞节 christmas xmas
+春节 过年 除夕 新年 spring festival newyear
+中秋 月饼 midautumn
+买菜 食材 杂货 超市 groceries grocery supermarket
+购物 采购 shopping buy purchase order
+牛奶 milk
+鸡蛋 eggs egg
+面包 吐司 bread toast
+早餐 早饭 breakfast 牛奶 面包 鸡蛋
+午餐 午饭 lunch
+晚餐 晚饭 dinner supper
+餐厅 饭店 饭馆 川菜馆 restaurant
+做饭 做菜 烹饪 菜谱 cook cooking recipe
+烧烤 烤肉 bbq barbecue grill
+咖啡 coffee
+水果 苹果 香蕉 fruit apple banana
+蔬菜 vegetables vegetable
+宠物 猫咪 小猫 小狗 狗狗 pet cat dog
+猫粮 狗粮 宠物食品 petfood catfood dogfood
+兽医 宠物医院 vet
+遛狗 walk dog
+植物 花草 盆栽 浇花 浇水 养花 plant plants flowers water garden
+打扫 清洁 保洁 家政 搞卫生 大扫除 clean cleaning cleaner housekeeping
+洗衣服 洗衣 laundry wash
+洗衣机 washer washing
+干洗 dry-clean cleaners
+冰箱 冷柜 fridge refrigerator
+空调 冷气 aircon ac
+暖气 取暖 供暖 加热器 heater heating
+灯泡 灯具 电灯 照明 light bulb lamp lighting
+水龙头 龙头 漏水 水管 faucet tap leak leaking plumber plumbing
+下水道 堵塞 马桶 疏通 drain toilet clog clogged
+窗户 窗子 window
+家具 桌子 椅子 沙发 床垫 furniture desk chair sofa mattress
+装修 翻新 renovation renovate
+搬家 搬迁 move moving
+蟑螂 老鼠 害虫 虫子 杀虫 pest cockroach roach mouse
+汽车 车子 car vehicle
+保养 机油 maintenance service oil
+洗车 carwash
+加油 油卡 gas fuel
+停车 停车位 parking park
+罚款 违章 罚单 fine ticket violation
+自行车 单车 脚踏车 bike bicycle
+健身 健身房 锻炼 运动 撸铁 gym workout exercise fitness
+跑步 慢跑 马拉松 run running jog marathon
+跑鞋 运动鞋 球鞋 sneakers shoes
+游泳 swim swimming
+瑜伽 yoga
+爬山 登山 徒步 hike hiking
+露营 帐篷 户外 camping camp tent
+衣服 服装 外套 羽绒服 clothes clothing jacket coat
+理发 剪头发 剪发 美发 理发店 haircut hairdresser barber salon
+防晒 防晒霜 sunscreen
+预约 预定 预订 book booking appointment reserve reservation schedule
+确认 核对 confirm check verify
+提醒 记得 remind reminder remember
+下载 download
+安装 install setup
+购票 买票 订票 ticket tickets
+演唱会 音乐会 concert
+展览 博物馆 exhibition museum
+外币 换汇 外汇 兑换 日元 美元 欧元 currency exchange
+社保 公积金 养老保险 social security pension
+居住证 暂住证 residence permit
+户口 户口本 户籍 household
+港澳 香港 澳门 hongkong macau
+二手 闲鱼 转卖 卖掉 secondhand sell used
+捐赠 捐款 donate donation
+志愿 义工 volunteer

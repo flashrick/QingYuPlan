@@ -1,0 +1,31 @@
+# Rust 构建产物
+target/
+**/*.rs.bk
+*.pdb
+# Cargo.lock 要提交:gpui 相关的几个包必须锁定在同一组版本上
+
+# 运行时文件、用户数据
+*.log
+*.tmp
+*.db
+*.db-wal
+*.db-shm
+*.cache
+/settings.toml
+
+# 密钥
+.env
+.env.*
+
+# 编辑器和工具
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+.claude/settings.local.json
+__pycache__/
+
+Thumbs.db
+Desktop.ini
+.DS_Store

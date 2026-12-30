@@ -1,0 +1,39 @@
+[package]
+name = "app"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "qingyuplan"
+path = "src/main.rs"
+
+[dependencies]
+sync.workspace = true
+theme.workspace = true
+platform.workspace = true
+plan.workspace = true
+search.workspace = true
+update.workspace = true
+gpui-kit = "0.9.1"
+rusqlite.workspace = true
+# 取窗口句柄;gpui 用的就是它
+raw-window-handle = "0.6"
+async-channel = "2"
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+toml = "0.8"
+# 给 AI 和别的程序用的本机接口
+tiny_http = "0.12"
+
+[build-dependencies]
+# 把图标和版本信息编进 exe;gpui 也用它,已在依赖树里
+embed-resource = "3"
+
+[dev-dependencies]
+gpui-kit = { version = "0.9.1", features = ["test-support"] }
+# 假的 Dropbox(crates/sync/tests/fake_dropbox)
+sha2 = "0.10"
+# 假的安装包
+zip = { version = "9.9.0", default-features = false, features = ["deflate-flate2"] }

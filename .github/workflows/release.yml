@@ -1,0 +1,85 @@
+# 推送 v* 标签时编译、测试、打包,并创建 GitHub Release。
+# 程序里的自动更新只认 `QingYuPlan-<标签>-win-x64.zip` 这个附件,和 GitHub 给它算的 SHA-256。
+#
+# 发一个新版本:改根 Cargo.toml 的 version(再 cargo build 一次,更新 Cargo.lock),写 docs/发布说明/v<版本>.md,
+# 提交到 main,然后
+#   git tag v<版本>
+#   git push origin v<版本>
+name: release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    env:
+      CARGO_TERM_COLOR: always
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check tag, version and release notes
+        shell: pwsh
+        run: |
+          $m = [regex]::Match((Get-Content -Raw Cargo.toml), '(?ms)^\[workspace\.package\].*?^version\s*=\s*"(\d+\.\d+\.\d+)"')
+          if ("v$($m.Groups[1].Value)" -ne $env:TAG) { throw "tag $env:TAG does not match Cargo.toml version $($m.Groups[1].Value)" }
+          if (-not (Test-Path "docs/发布说明/$env:TAG.md")) { throw "missing docs/发布说明/$env:TAG.md" }
+
+      # 固定为开发机上用的版本:新版 clippy 会加新的检查,不能让 Rust 升级把发布卡住
+      - name: Install Rust
+        shell: pwsh
+        run: |
+          rustup toolchain install 1.95.0 --profile minimal --component clippy
+          rustup default 1.95.0
+
+      - name: Clippy
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+
+      - name: Tests
+        run: cargo test --locked --workspace
+
+      - name: Third-party notices
+        shell: pwsh
+        run: |
+          cargo install cargo-about --version 0.9.3 --locked --features cli
+          New-Item -ItemType Directory -Force target/dist | Out-Null
+          cargo about generate --locked --workspace about.hbs -o target/dist/THIRD-PARTY-NOTICES.txt
+
+      - name: Package
+        id: pkg
+        shell: pwsh
+        run: ./tools/release.ps1 -NeedNotices
+
+      - name: Create release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create $env:TAG "${{ steps.pkg.outputs.zip }}" --verify-tag --title "轻语清单 $env:TAG" --notes-file "docs/发布说明/$env:TAG.md" --latest
+
+      # 没有校验值的安装包,程序不会装
+      - name: Verify the published asset digest
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $want = "sha256:${{ steps.pkg.outputs.sha256 }}"
+          for ($i = 0; $i -lt 10; $i++) {
+            $rel = gh api "repos/${{ github.repository }}/releases/latest" | ConvertFrom-Json
+            $asset = @($rel.assets | Where-Object { $_.name -eq "QingYuPlan-$env:TAG-win-x64.zip" })
+            if ($rel.tag_name -eq $env:TAG -and $asset.Count -eq 1 -and $asset[0].digest -eq $want) { Write-Host "OK: $want"; exit 0 }
+            Start-Sleep -Seconds 3
+          }
+          throw "latest=$($rel.tag_name) digest=$($asset.digest) want=$want; clients will reject this release"

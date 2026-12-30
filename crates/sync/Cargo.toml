@@ -1,0 +1,21 @@
+[package]
+name = "sync"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+# 清单的数据库和 Dropbox 同步。不依赖界面,也不直接调 Windows 接口:
+# 随机数、密钥存取、电脑名由 app 传进来。
+
+[dependencies]
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["native-tls", "gzip", "charset", "json", "system-proxy"] }
+tokio = { version = "1", features = ["rt", "time", "sync", "macros"] }
+flate2 = "1.1"
+sha2 = "0.10"
+async-channel = "2"
+
+[dev-dependencies]
+tiny_http = "0.12"

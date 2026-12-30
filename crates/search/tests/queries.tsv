@@ -1,0 +1,154 @@
+# dev 用来调参,test 只用来验收,none 应当没有好结果
+# 组<TAB>类<TAB>搜的词<TAB>想找的任务(;分隔,找到任何一个都算)
+dev	sem	看牙	给牙医打电话预约复查
+dev	sem	牙疼	给牙医打电话预约复查
+dev	sem	过年的车票	订春节回家的火车票
+dev	sem	出国证件	续签护照;办港澳通行证;查去日本的签证材料
+dev	sem	吃的东西	买牛奶、鸡蛋和面包;买烧烤用的木炭;包饺子;学做红烧肉;订生日蛋糕;Buy a birthday cake for Lily;买猫粮
+dev	sem	汽车维修	给车做保养
+dev	sem	宠物看医生	给猫打疫苗
+dev	sem	找工作	更新简历
+dev	sem	女儿学校的事	参加家长会;给孩子报游泳班
+dev	sem	住的地方	订酒店;预订周末露营地
+dev	sem	理发	预约剪头发
+dev	sem	衣服要洗	把冬天的羽绒服送去干洗;买洗衣液和纸巾;洗衣机除垢
+dev	sem	家里漏水	修卫生间漏水的龙头
+dev	sem	退货	退掉那双大了一码的运动鞋
+dev	sem	出差的钱	报销上个月的差旅费
+dev	sem	数据库升级	Upgrade the database to Postgres 17
+dev	sem	代码审查	Review the pull request about sync retries
+dev	sem	驾照	Renew driver's license;学车:约科目二
+dev	sem	取消会员	Cancel Netflix subscription
+dev	sem	暖气坏了	Call the landlord about the broken heater
+dev	sem	跑步比赛	报名半程马拉松
+dev	sem	招人	准备面试题
+dev	sem	请假	申请年假
+dev	sem	网站太慢	优化首页加载速度
+dev	sem	借给别人的钱	催老张还钱
+dev	sem	椅子 腰疼	买一把新的人体工学椅
+dev	sem	科幻小说	读《三体》
+dev	sem	做饭	学做红烧肉;包饺子
+dev	sem	虫子	灭蟑螂
+dev	sem	眼睛不舒服	看眼科
+dev	lex	牙医复查	给牙医打电话预约复查
+dev	lex	回家火车	订春节回家的火车票
+dev	lex	季报	整理季度报告,发给团队确认
+dev	lex	合同盖章	打印合同并寄出
+dev	lex	登录错位	修复登录页在手机上错位的问题
+dev	pinyin	yayi	给牙医打电话预约复查
+dev	pinyin	huzhao	续签护照
+dev	pinyin	bxcl	报销上个月的差旅费
+dev	pinyin	nnjd	买牛奶、鸡蛋和面包
+dev	typo	预约副查	给牙医打电话预约复查
+dev	typo	续签护罩	续签护照
+dev	typo	宽代套餐	换宽带套餐
+dev	typo	postgers	Upgrade the database to Postgres 17
+dev	typo	suscription	Cancel Netflix subscription
+test	sem	看病	给牙医打电话预约复查;看眼科;预约年度体检;给猫打疫苗;打流感疫苗
+test	sem	植物	浇花;买圣诞树
+test	sem	借的书	归还图书馆的书
+test	sem	送长辈的东西	给妈妈买生日礼物;给奶奶寄降压药
+test	sem	信用卡账单	还信用卡
+test	sem	家里太暗	换厨房的灯泡
+test	sem	小猫的吃的	买猫粮
+test	sem	包裹	取快递
+test	sem	演讲	准备周一的产品分享
+test	sem	网址要过期了	续费域名
+test	sem	照片存档	备份电脑里的照片
+test	sem	乐器	学吉他:练习 F 和弦
+test	sem	锻炼身体	去健身房办卡;报名半程马拉松;买跑鞋
+test	sem	去香港	办港澳通行证
+test	sem	交租	给房东转房租
+test	sem	朋友聚餐	和老王吃饭
+test	sem	客户催进度	回复客户的邮件
+test	sem	单元测试	Write unit tests for the parser
+test	sem	生日派对	订生日蛋糕;Buy a birthday cake for Lily;给妈妈买生日礼物
+test	sem	新员工入职	给新同事开通账号权限
+test	sem	预防感冒	打流感疫苗
+test	sem	电影	看《奥本海默》
+test	sem	上网太慢	换宽带套餐
+test	sem	手机不耐用	给手机换电池
+test	sem	二手	把旧手机卖掉
+test	sem	家政	找保洁打扫屋子
+test	sem	结婚	选婚礼场地;给同学随份子
+test	sem	外语	练习英语口语;背单词;报名日语考试
+test	sem	出去玩	预订周末露营地;订酒店;查去日本的签证材料;收拾行李;买旅行保险;换人民币成日元
+test	sem	外币	换人民币成日元
+test	sem	服务器费用	关掉不用的云服务器
+test	sem	屋里很冷	修窗户,漏风;Call the landlord about the broken heater
+test	sem	马桶堵了	通下水道
+test	sem	开车被罚	处理违章罚款
+test	sem	欠朋友的	还小李的钱
+test	sem	交税	报税
+test	sem	KPI	定下季度的目标
+test	sem	考驾照	学车:约科目二;Renew driver's license
+test	sem	证件丢了	补办身份证
+test	sem	每周汇报	给老板发周报
+test	lex	妈妈礼物	给妈妈买生日礼物
+test	lex	猫疫苗	给猫打疫苗
+test	lex	漏水龙头	修卫生间漏水的龙头
+test	lex	转接头投影	买会议用的投影转接头
+test	lex	日本材料	查去日本的签证材料
+test	lex	pr sync	Review the pull request about sync retries
+test	sem	guitar	学吉他:练习 F 和弦
+test	pinyin	jita	学吉他:练习 F 和弦
+test	pinyin	wuyef	交物业费
+test	pinyin	zxc	修自行车链条
+test	pinyin	fapiao	报销上个月的差旅费
+test	typo	换灯炮	换厨房的灯泡
+test	typo	居主证	办居住证
+test	typo	圣旦树	买圣诞树
+test	typo	databse	Upgrade the database to Postgres 17
+test	typo	晾衣驾	给阳台装晾衣架
+none	none	火箭发射	-
+none	none	考古发掘	-
+none	none	量子力学	-
+none	none	xqzwk	-
+none	none	股票开户	-
+none	none	高尔夫	-
+# final 在写同义词表和调参之前写好,不看着它改
+final	sem	车票	订春节回家的火车票
+final	sem	早餐材料	买牛奶、鸡蛋和面包
+final	sem	公司聚会场地	预约会议室
+final	sem	水电煤	交电费;交物业费
+final	sem	儿子学游泳	给孩子报游泳班
+final	sem	身体检查	预约年度体检
+final	sem	老鼠蟑螂	灭蟑螂
+final	sem	房子租金	给房东转房租
+final	sem	猫咪打针	给猫打疫苗
+final	sem	退款	退掉那双大了一码的运动鞋;报税
+final	sem	弹琴	学吉他:练习 F 和弦
+final	sem	爸爸 手机	给爸爸设置新手机
+final	sem	存储空间备份	备份电脑里的照片
+final	sem	开会记录	整理会议纪要
+final	sem	户外过夜	预订周末露营地
+final	sem	打印机没墨了	买打印机墨盒
+final	sem	冰箱有味道	清理冰箱
+final	sem	药	给奶奶寄降压药
+final	sem	界面显示不对	修复登录页在手机上错位的问题
+final	sem	写测试	Write unit tests for the parser
+final	sem	房东 维修	Call the landlord about the broken heater
+final	sem	蛋糕	订生日蛋糕;Buy a birthday cake for Lily
+final	sem	视频网站退订	Cancel Netflix subscription
+final	sem	合并代码	Review the pull request about sync retries
+final	sem	护肤防晒	买防晒霜
+final	sem	眼镜度数	换近视眼镜
+final	sem	passport	续签护照
+final	sem	dentist	给牙医打电话预约复查
+final	sem	flight or train ticket	订春节回家的火车票
+final	sem	tax	报税
+final	lex	三年级	参加家长会
+final	lex	川菜	和老王吃饭
+final	lex	旧手机	把旧手机卖掉
+final	lex	婚礼地点	选婚礼场地
+final	lex	面试候选人	准备面试题
+final	lex	周末木炭	买烧烤用的木炭
+final	pinyin	mianshi	准备面试题
+final	pinyin	fangzu	给房东转房租
+final	pinyin	hsr	学做红烧肉
+final	pinyin	xinyongka	还信用卡
+final	typo	防晒双	买防晒霜
+final	typo	体捡	预约年度体检
+final	typo	会议记要	整理会议纪要
+final	typo	疫描	给猫打疫苗;打流感疫苗
+final	typo	landlrod	Call the landlord about the broken heater
